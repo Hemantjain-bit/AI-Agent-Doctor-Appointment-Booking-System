@@ -1,0 +1,17 @@
+# --- Core AI & Agent Frameworks ---
+langchain>=0.1.0
+langchain-core
+langchain-groq
+langgraph
+
+# --- Data Manipulation ---
+pandas
+
+# --- Backend API (FastAPI) ---
+fastapi
+uvicorn
+python-multipart
+jinja2
+
+# --- Frontend UI (Streamlit) ---
+streamlit
